@@ -14,7 +14,7 @@ CloudCampus is a simple cloud-based online service for booking university study 
 - Students who need study rooms or equipment
 - Teaching staff who book rooms for sessions
 - Administration and IT staff who manage rooms and equipment
-- 
+ 
 ## Benefits
 - Saves time compared to manual booking
 - Avoids double bookings
